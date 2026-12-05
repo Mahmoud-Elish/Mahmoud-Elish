@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 280" width="594" height="280" role="img" aria-label="When I commit: 37 public commits by hour, Cairo time; busiest hour 19:00">
+  <style>
+    .bg { fill: #0d1117; } .panel { fill: #161b22; } .edge { stroke: #30363d; }
+    .fg { fill: #e6edf3; } .muted { fill: #9da7b3; } .dim { fill: #7d8590; }
+    .accent { fill: #58a6ff; } .accent-line { stroke: #58a6ff; } .chip { fill: #1f2630; }
+    .kw { fill: #ff7b72; } .str { fill: #a5d6ff; } .type { fill: #d2a8ff; } .num { fill: #79c0ff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; } .panel { fill: #f6f8fa; } .edge { stroke: #d0d7de; }
+      .fg { fill: #1f2328; } .muted { fill: #59636e; } .dim { fill: #6e7781; }
+      .accent { fill: #0969da; } .accent-line { stroke: #0969da; } .chip { fill: #eaeef2; }
+      .kw { fill: #cf222e; } .str { fill: #0a3069; } .type { fill: #8250df; } .num { fill: #0550ae; }
+    }
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .rise { animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    
+  </style>
+<rect class="bg" width="594" height="280" rx="16"/>
+<rect class="panel edge" x="4" y="4" width="586" height="272" rx="14" stroke-width="1"/><text class="fg" x="30" y="40" font-size="17" font-weight="700">When I commit</text><text class="dim" x="30" y="60" font-size="12">37 public commits by hour of the day, Cairo time</text><text class="fg" x="560" y="40" font-size="24" font-weight="800" text-anchor="end">19:00</text><text class="dim" x="560" y="60" font-size="12" text-anchor="end">is my busiest hour</text><g class="rise"><rect class="chip" x="30.0" y="156.0" width="15" height="84.0" rx="3"/><rect class="chip" x="52.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="75.0" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="97.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="120.0" y="226.0" width="15" height="14.0" rx="3"/><rect class="chip" x="142.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="165.0" y="212.0" width="15" height="28.0" rx="3"/><rect class="chip" x="187.5" y="198.0" width="15" height="42.0" rx="3"/><rect class="chip" x="210.0" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="232.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="255.0" y="226.0" width="15" height="14.0" rx="3"/><rect class="chip" x="277.5" y="184.0" width="15" height="56.0" rx="3"/><rect class="chip" x="300.0" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="322.5" y="198.0" width="15" height="42.0" rx="3"/><rect class="chip" x="345.0" y="226.0" width="15" height="14.0" rx="3"/><rect class="chip" x="367.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="390.0" y="226.0" width="15" height="14.0" rx="3"/><rect class="chip" x="412.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="435.0" y="240.0" width="15" height="2.0" rx="3"/><rect class="accent" x="457.5" y="100.0" width="15" height="140.0" rx="3"/><rect class="chip" x="480.0" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="502.5" y="240.0" width="15" height="2.0" rx="3"/><rect class="chip" x="525.0" y="212.0" width="15" height="28.0" rx="3"/><rect class="chip" x="547.5" y="198.0" width="15" height="42.0" rx="3"/><text class="dim" x="37.0" y="260" font-size="11" text-anchor="middle">00:00</text><text class="dim" x="172.0" y="260" font-size="11" text-anchor="middle">06:00</text><text class="dim" x="307.0" y="260" font-size="11" text-anchor="middle">12:00</text><text class="dim" x="442.0" y="260" font-size="11" text-anchor="middle">18:00</text></g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140" role="img" aria-label="10+ ASP.NET Core API modules, 3+ years with C# and .NET, 4 roles: backend &amp; full stack, 6 platform areas worked on">
+  <style>
+    .bg { fill: #0d1117; } .panel { fill: #161b22; } .edge { stroke: #30363d; }
+    .fg { fill: #e6edf3; } .muted { fill: #9da7b3; } .dim { fill: #7d8590; }
+    .accent { fill: #58a6ff; } .accent-line { stroke: #58a6ff; } .chip { fill: #1f2630; }
+    .kw { fill: #ff7b72; } .str { fill: #a5d6ff; } .type { fill: #d2a8ff; } .num { fill: #79c0ff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; } .panel { fill: #f6f8fa; } .edge { stroke: #d0d7de; }
+      .fg { fill: #1f2328; } .muted { fill: #59636e; } .dim { fill: #6e7781; }
+      .accent { fill: #0969da; } .accent-line { stroke: #0969da; } .chip { fill: #eaeef2; }
+      .kw { fill: #cf222e; } .str { fill: #0a3069; } .type { fill: #8250df; } .num { fill: #0550ae; }
+    }
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .rise { animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    
+  </style>
+<rect class="bg" width="1200" height="140" rx="16"/>
+<rect class="panel edge" x="4" y="4" width="290" height="132" rx="14" stroke-width="1"/><g class="rise"><text class="fg" x="30" y="74" font-size="44" font-weight="800">10+</text><text class="muted" x="30" y="108" font-size="15">ASP.NET Core API modules</text></g>
+<rect class="panel edge" x="302" y="4" width="290" height="132" rx="14" stroke-width="1"/><g class="rise"><text class="fg" x="328" y="74" font-size="44" font-weight="800">3+</text><text class="muted" x="328" y="108" font-size="15">years with C# and .NET</text></g>
+<rect class="panel edge" x="600" y="4" width="290" height="132" rx="14" stroke-width="1"/><g class="rise"><text class="fg" x="626" y="74" font-size="44" font-weight="800">4</text><text class="muted" x="626" y="108" font-size="15">roles: backend &amp; full stack</text></g>
+<rect class="panel edge" x="898" y="4" width="290" height="132" rx="14" stroke-width="1"/><g class="rise"><text class="fg" x="924" y="74" font-size="44" font-weight="800">6</text><text class="muted" x="924" y="108" font-size="15">platform areas worked on</text></g>
+
+</svg>

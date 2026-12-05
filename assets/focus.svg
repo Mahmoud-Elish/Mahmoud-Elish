@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 290" width="1200" height="290" role="img" aria-label="What I work on: Trading (orders, purchase power, pre-confirmation); Market connectivity (FIX protocol with QuickFIX/n); Financial accounting (journals, daily ledgers, cash balances); CRM (customers and segmentation); Administration &amp; mobile BFF (users, permissions, client channel); Shared packages (communication, caching, observability)">
+  <style>
+    .bg { fill: #0d1117; } .panel { fill: #161b22; } .edge { stroke: #30363d; }
+    .fg { fill: #e6edf3; } .muted { fill: #9da7b3; } .dim { fill: #7d8590; }
+    .accent { fill: #58a6ff; } .accent-line { stroke: #58a6ff; } .chip { fill: #1f2630; }
+    .kw { fill: #ff7b72; } .str { fill: #a5d6ff; } .type { fill: #d2a8ff; } .num { fill: #79c0ff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; } .panel { fill: #f6f8fa; } .edge { stroke: #d0d7de; }
+      .fg { fill: #1f2328; } .muted { fill: #59636e; } .dim { fill: #6e7781; }
+      .accent { fill: #0969da; } .accent-line { stroke: #0969da; } .chip { fill: #eaeef2; }
+      .kw { fill: #cf222e; } .str { fill: #0a3069; } .type { fill: #8250df; } .num { fill: #0550ae; }
+    }
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .rise { animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    
+  </style>
+<rect class="bg" width="1200" height="290" rx="16"/>
+<rect class="panel edge" x="4" y="4" width="1192" height="282" rx="14" stroke-width="1"/><text class="fg" x="40" y="44" font-size="20" font-weight="700">What I work on</text><text class="dim" x="40" y="66" font-size="13">areas of the investment platform I build in my current role</text><g class="rise"><rect class="accent" x="40" y="90" width="4" height="36" rx="2"/><text class="fg" x="58" y="104" font-size="16" font-weight="700">Trading</text><text class="muted" x="58" y="124" font-size="13">orders, purchase power, pre-confirmation</text>
+<rect class="accent" x="40" y="146" width="4" height="36" rx="2"/><text class="fg" x="58" y="160" font-size="16" font-weight="700">Market connectivity</text><text class="muted" x="58" y="180" font-size="13">FIX protocol with QuickFIX/n</text>
+<rect class="accent" x="40" y="202" width="4" height="36" rx="2"/><text class="fg" x="58" y="216" font-size="16" font-weight="700">Financial accounting</text><text class="muted" x="58" y="236" font-size="13">journals, daily ledgers, cash balances</text>
+<rect class="accent" x="620" y="90" width="4" height="36" rx="2"/><text class="fg" x="638" y="104" font-size="16" font-weight="700">CRM</text><text class="muted" x="638" y="124" font-size="13">customers and segmentation</text>
+<rect class="accent" x="620" y="146" width="4" height="36" rx="2"/><text class="fg" x="638" y="160" font-size="16" font-weight="700">Administration &amp; mobile BFF</text><text class="muted" x="638" y="180" font-size="13">users, permissions, client channel</text>
+<rect class="accent" x="620" y="202" width="4" height="36" rx="2"/><text class="fg" x="638" y="216" font-size="16" font-weight="700">Shared packages</text><text class="muted" x="638" y="236" font-size="13">communication, caching, observability</text>
+</g>
+</svg>

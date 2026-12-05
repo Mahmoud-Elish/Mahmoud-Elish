@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594 280" width="594" height="280" role="img" aria-label="Totals: 93 public contributions, all time, 37 commits, 38 active days, 14 public repositories, 3 languages">
+  <style>
+    .bg { fill: #0d1117; } .panel { fill: #161b22; } .edge { stroke: #30363d; }
+    .fg { fill: #e6edf3; } .muted { fill: #9da7b3; } .dim { fill: #7d8590; }
+    .accent { fill: #58a6ff; } .accent-line { stroke: #58a6ff; } .chip { fill: #1f2630; }
+    .kw { fill: #ff7b72; } .str { fill: #a5d6ff; } .type { fill: #d2a8ff; } .num { fill: #79c0ff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; } .panel { fill: #f6f8fa; } .edge { stroke: #d0d7de; }
+      .fg { fill: #1f2328; } .muted { fill: #59636e; } .dim { fill: #6e7781; }
+      .accent { fill: #0969da; } .accent-line { stroke: #0969da; } .chip { fill: #eaeef2; }
+      .kw { fill: #cf222e; } .str { fill: #0a3069; } .type { fill: #8250df; } .num { fill: #0550ae; }
+    }
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .rise { animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    
+  </style>
+<rect class="bg" width="594" height="280" rx="16"/>
+<rect class="panel edge" x="4" y="4" width="586" height="272" rx="14" stroke-width="1"/><text class="fg" x="30" y="40" font-size="17" font-weight="700">Totals</text><text class="dim" x="30" y="60" font-size="12">Counted from public GitHub activity</text><g class="rise"><text class="fg" x="30" y="106" font-size="14"><tspan font-weight="700">93</tspan><tspan class="muted"> public contributions, all time</tspan></text><text class="fg" x="30" y="138" font-size="14"><tspan font-weight="700">37</tspan><tspan class="muted"> commits</tspan></text><text class="fg" x="30" y="170" font-size="14"><tspan font-weight="700">38</tspan><tspan class="muted"> active days</tspan></text><text class="fg" x="30" y="202" font-size="14"><tspan font-weight="700">14</tspan><tspan class="muted"> public repositories</tspan></text><text class="fg" x="30" y="234" font-size="14"><tspan font-weight="700">3</tspan><tspan class="muted"> languages</tspan></text></g>
+</svg>

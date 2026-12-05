@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="93 public contributions all time, 14 public repositories, joined GitHub May 2022, busiest month July 2023. Public repositories only. Company work lives in private repositories.">
+  <style>
+    .bg { fill: #0d1117; } .panel { fill: #161b22; } .edge { stroke: #30363d; }
+    .fg { fill: #e6edf3; } .muted { fill: #9da7b3; } .dim { fill: #7d8590; }
+    .accent { fill: #58a6ff; } .accent-line { stroke: #58a6ff; } .chip { fill: #1f2630; }
+    .kw { fill: #ff7b72; } .str { fill: #a5d6ff; } .type { fill: #d2a8ff; } .num { fill: #79c0ff; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; } .panel { fill: #f6f8fa; } .edge { stroke: #d0d7de; }
+      .fg { fill: #1f2328; } .muted { fill: #59636e; } .dim { fill: #6e7781; }
+      .accent { fill: #0969da; } .accent-line { stroke: #0969da; } .chip { fill: #eaeef2; }
+      .kw { fill: #cf222e; } .str { fill: #0a3069; } .type { fill: #8250df; } .num { fill: #0550ae; }
+    }
+    text { font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+    .rise { animation: rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    
+  </style>
+<rect class="bg" width="1200" height="280" rx="16"/>
+<rect class="panel edge" x="4" y="4" width="1192" height="272" rx="14" stroke-width="1"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58a6ff" stop-opacity="0.35"/><stop offset="1" stop-color="#58a6ff" stop-opacity="0"/></linearGradient></defs>
+<text class="fg" x="30" y="40" font-size="17" font-weight="700">Mahmoud-Elish (Mahmoud Elish)</text>
+<text class="dim" x="30" y="60" font-size="12">Public repositories only. Company work lives in private repositories.</text>
+<text class="fg" x="1168" y="40" font-size="24" font-weight="800" text-anchor="end">93</text>
+<text class="dim" x="1168" y="60" font-size="12" text-anchor="end">public contributions, all time</text>
+<g class="rise">
+<text class="fg" x="30" y="122" font-size="14"><tspan font-weight="700">14</tspan><tspan class="muted"> public repositories</tspan></text>
+<text class="fg" x="30" y="160" font-size="14"><tspan font-weight="700">May 2022</tspan><tspan class="muted"> joined GitHub</tspan></text>
+<text class="fg" x="30" y="198" font-size="14"><tspan font-weight="700">July 2023</tspan><tspan class="muted"> busiest public month</tspan></text>
+<path d="M330.0,220.3 C351.8,220.3 351.8,191.3 373.7,191.3 C395.5,191.3 395.5,80.0 417.4,80.0 C439.2,80.0 439.2,230.0 461.1,230.0 C482.9,230.0 482.9,215.5 504.7,215.5 C526.6,215.5 526.6,230.0 548.4,230.0 C570.3,230.0 570.3,171.9 592.1,171.9 C613.9,171.9 613.9,230.0 635.8,230.0 C657.6,230.0 657.6,230.0 679.5,230.0 C701.3,230.0 701.3,230.0 723.2,230.0 C745.0,230.0 745.0,230.0 766.8,230.0 C788.7,230.0 788.7,230.0 810.5,230.0 C832.4,230.0 832.4,215.5 854.2,215.5 C876.1,215.5 876.1,220.3 897.9,220.3 C919.7,220.3 919.7,191.3 941.6,191.3 C963.4,191.3 963.4,210.6 985.3,210.6 C1007.1,210.6 1007.1,176.8 1028.9,176.8 C1050.8,176.8 1050.8,210.6 1072.6,210.6 C1094.5,210.6 1094.5,210.6 1116.3,210.6 C1138.2,210.6 1138.2,230.0 1160.0,230.0 L1160,230 L330,230 Z" fill="url(#g)"/><path class="accent-line" d="M330.0,220.3 C351.8,220.3 351.8,191.3 373.7,191.3 C395.5,191.3 395.5,80.0 417.4,80.0 C439.2,80.0 439.2,230.0 461.1,230.0 C482.9,230.0 482.9,215.5 504.7,215.5 C526.6,215.5 526.6,230.0 548.4,230.0 C570.3,230.0 570.3,171.9 592.1,171.9 C613.9,171.9 613.9,230.0 635.8,230.0 C657.6,230.0 657.6,230.0 679.5,230.0 C701.3,230.0 701.3,230.0 723.2,230.0 C745.0,230.0 745.0,230.0 766.8,230.0 C788.7,230.0 788.7,230.0 810.5,230.0 C832.4,230.0 832.4,215.5 854.2,215.5 C876.1,215.5 876.1,220.3 897.9,220.3 C919.7,220.3 919.7,191.3 941.6,191.3 C963.4,191.3 963.4,210.6 985.3,210.6 C1007.1,210.6 1007.1,176.8 1028.9,176.8 C1050.8,176.8 1050.8,210.6 1072.6,210.6 C1094.5,210.6 1094.5,210.6 1116.3,210.6 C1138.2,210.6 1138.2,230.0 1160.0,230.0" fill="none" stroke-width="2.5"/>
+<circle class="accent" cx="417.4" cy="80.0" r="5"/>
+</g><text class="dim" x="330.0" y="252" font-size="11" text-anchor="middle">May 23</text><text class="dim" x="461.1" y="252" font-size="11" text-anchor="middle">Aug 23</text><text class="dim" x="592.1" y="252" font-size="11" text-anchor="middle">Nov 23</text><text class="dim" x="723.2" y="252" font-size="11" text-anchor="middle">Feb 24</text><text class="dim" x="854.2" y="252" font-size="11" text-anchor="middle">May 24</text><text class="dim" x="985.3" y="252" font-size="11" text-anchor="middle">Aug 24</text><text class="dim" x="1116.3" y="252" font-size="11" text-anchor="middle">Nov 24</text>
+</svg>
